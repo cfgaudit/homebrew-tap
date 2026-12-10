@@ -3,28 +3,28 @@
 class Cfgaudit < Formula
   desc "Security auditor for AI-agent configuration files"
   homepage "https://github.com/cfgaudit/cfgaudit"
-  version "1.23.0"
+  version "1.24.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/cfgaudit/cfgaudit/releases/download/v#{version}/cfgaudit_#{version}_darwin_arm64.tar.gz"
-      sha256 "f4f9fdc957c87844ab06f1d3e12025d34d2fb470de5967397e508bdf977222b1"
+      sha256 "f9c97d0147a99d6d3af3bd543530cdf86231289279b03dcabaf99595ee5e13f6"
     end
     on_intel do
       url "https://github.com/cfgaudit/cfgaudit/releases/download/v#{version}/cfgaudit_#{version}_darwin_amd64.tar.gz"
-      sha256 "6533ecb56a366eb944d3eb971f593fc64fb811fa5053caad6e8c7ab6dbe401a6"
+      sha256 "732923baeed0646586fdf38168ef3c4f9935486159184ed21a1cf6746b7d2a8b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/cfgaudit/cfgaudit/releases/download/v#{version}/cfgaudit_#{version}_linux_arm64.tar.gz"
-      sha256 "c8ec136d4127204e9b63d56d83df8b37876ce874e776a23e2640ffe0a6532e53"
+      sha256 "a1e69b79912a0ba9f0142e61074e993c8f255bd13241df3967bbe22e0a0e9ed7"
     end
     on_intel do
       url "https://github.com/cfgaudit/cfgaudit/releases/download/v#{version}/cfgaudit_#{version}_linux_amd64.tar.gz"
-      sha256 "31af5dd40725fe58e2713e7f6dacf8c4536490dd411e994bfc955981d14fbad2"
+      sha256 "34a39ba4c13bc07561883f0b8255599ca98a91ef8a34eab97166edbfe1a8034c"
     end
   end
 
